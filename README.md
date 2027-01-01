@@ -511,6 +511,7 @@ Initially created by [Marko Denic](https://markodenic.com) on [Twitter](https://
 | https://tailwindtemplates.co |
 | https://themeselection.com   |
 | https://freedl.pages.dev/ |
+
 [⬆ back to top](#table-of-contents)
 
 ## Newsletters:
